@@ -3,3 +3,8 @@
 let a=5;
 let b=6;
 console.log("sum of :", a + b);
+let penPrice=10;
+let bookPrice=20;
+// console.log("The total  price is :",penPrice+bookPrice,"rupees" );
+let output =`The total price is : ${bookPrice} rupees`;
+console.log(output);
