@@ -29,3 +29,7 @@ let c=3
 let d=5;
  d=c;
 console.log(d);
+
+let age=18;
+console.log(age>=18);
+5==5;
