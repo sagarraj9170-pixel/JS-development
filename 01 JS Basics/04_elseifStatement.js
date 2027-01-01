@@ -11,3 +11,14 @@ else if(marks>=33){
 else if(marks<33){
     console.log("F");
 }
+
+
+
+let month = "january";
+
+if (month==="january"){
+    console.log("winter is here");
+}
+else if(month==="April"){
+    console.log("summer is here");
+}
