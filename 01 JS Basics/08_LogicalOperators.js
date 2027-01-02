@@ -20,3 +20,9 @@ if (!(Amount<20)){
     console.log("pass");
     console.log("A+");
 }
+
+
+let Mrp=75;
+if ((Mrp>33 && Mrp<=80) || !false){
+    console.log("pass");
+}
