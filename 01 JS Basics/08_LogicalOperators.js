@@ -1,0 +1,15 @@
+let marks=90;
+
+if (marks>=33 && marks>=90){
+    console.log("pass");
+    console.log("A+");
+}
+
+
+
+let price=45;
+
+if(price>=20 || price<=45){
+    console.log("minPrice");
+    console.log("bestPrice");
+}
